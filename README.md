@@ -1,9 +1,9 @@
 # EMBER: Embodied Benchmark for Evaluation and Reasoning
 
-Official implementation of the EMBER framework for evaluating "Mind-to-Muscle" generalization.
+Official implementation of the EMBER framework for evaluating "mind-to-muscle" generalization.
 
 ## 🚀 Overview
-EMBER isolates the agent's ability to adapt motoric behavior across variations in physical interaction. It decouples **Kinematic Trajectory** (the Mind) from **Dynamic Stability** (the Muscle).
+EMBER isolates the agent's ability to adapt motoric behavior across variations in physical interaction. It decouples **kinematic trajectory** (the mind) from **dynamic stability** (the muscle).
 
 ## 🧪 Task Families
 1. **EMBER-Pendulum:** Classical dynamics under gravitational shift.
