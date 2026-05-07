@@ -1,0 +1,1 @@
+Store MuJoCo .xml models here.

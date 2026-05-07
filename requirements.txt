@@ -1,0 +1,4 @@
+gymnasium[mujoco]
+mujoco>=3.0.0
+numpy
+matplotlib
